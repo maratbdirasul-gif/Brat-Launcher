@@ -81,8 +81,8 @@ jobs:
       - name: Build Release .apk
         run: |
           # Build the launcher
-          gradle :app_pojavlauncher:assembleRelease
-          mv app_pojavlauncher/build/outputs/apk/release/app_pojavlauncher-release.apk out/app-release.apk
+          gradle :app_pojavlauncher:assembleDebug
+          cp app_pojavlauncher/build/outputs/apk/debug/app_pojavlauncher-debug.apk out/app-release.apk        
 
       - name: Gen md5sums
         run: |
